@@ -4,7 +4,7 @@
 Nature.js is a deep-learning library.
 
 ## What does this library contain?
-Nt contains:
+Nature.js contains:
 - Trained networks (XOR, AND, NOT, NAND)
 - Trainer Class
 - Networks Class

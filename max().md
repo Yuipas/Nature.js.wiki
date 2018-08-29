@@ -12,4 +12,4 @@
 * **Syntax:** nature.util.max(list)
 * **Parameters:** 
   - list: number array.
-* **Returns:** undefined
+* **Returns:** number

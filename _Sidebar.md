@@ -1,7 +1,7 @@
 ## Nature.js
 
 ### Class
-[Neuron](Neuron)
+
 ***
 
 ### Util
@@ -20,3 +20,12 @@
   - [Sigmoid](Activation#sigmoid)
   - [ReLU](Activation#relu)
   - [Tanh](Activation#tanh)
+
+* [Loss](Loss)
+  - [MeanSquaredError](Loss#meansquarederror)
+  - [AbsoluteDifference](Loss#absolutedifference)
+  - [percentageAbsDiff](Loss#percentageabsdiff)
+
+* [Learning](Learning)
+  - [plat](Learning#plat)
+

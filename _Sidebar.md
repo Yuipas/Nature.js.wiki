@@ -14,3 +14,9 @@
 * [print](Util#print)
 * [matMul](Util#matmul)
 ***
+
+### Methods
+* [Activation](Activation)
+  - [Sigmoid](Activation#sigmoid)
+  - [ReLU](Activation#relu)
+  - [Tanh](Activation#tanh)

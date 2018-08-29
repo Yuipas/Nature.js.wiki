@@ -80,3 +80,117 @@
   - arg1: number or array
   - arg2: number
 * **Returns:** object (if arg1 is an array) or number.
+
+***
+
+### oneHot()
+
+* **Description:** returns a [oneHot](https://en.wikipedia.org/wiki/One-hot) array.
+
+* **Example(s):** 
+    ```javascript
+    let label = 3;
+    let targets = nt.util.oneHot(label, 10);
+    nt.util.print(targets);
+    /* Array(10)
+     * ├─ 0
+     * ├─ 0
+     * ├─ 0
+     * ├─ 1
+     * ├─ 0
+     * ├─ 0
+     * ├─ 0
+     * ├─ 0
+     * ├─ 0
+     * └─ 0
+     */
+    ```
+
+* **Syntax:** nature.util.oneHot(index, length)
+* **Parameters:** 
+  - index: index to be one.
+  - length: length of the array.
+* **Returns:** array
+
+***
+
+### clone()
+
+* **Description:** returns a [deep](https://en.wikipedia.org/wiki/Object_copying#Deep_copy) copy of an object.
+
+* **Example(s):** 
+   ```javascript
+   let profile = {name: 'Yuipas', http: 'https://github.com/Yuipas'};
+   let shallow = profile;
+   let deep = nature.util.clone(profile);
+  
+   shallow.name = 'Elon Musk';
+   console.log(profile.name); // Elon Musk
+   console.log(deep.name);    // Yuipas
+   ```
+
+* **Syntax:** nature.util.clone(obj)
+* **Parameters:** 
+  - obj: object to be copied.
+* **Returns:** object.
+
+***
+
+### isEqual()
+
+* **Description:** checks if both arrays are equal.
+
+* **Example(s):** 
+   ```javascript
+   let a1 = [4, [1, 1]];
+   let a2 = [4, 1, 1];
+   let a3 = [4, [1, 1]];
+   
+   nt.util.isEqual(a1, a2) // false
+   nt.util.isEqual(a1, a3) // true
+   nt.util.isEqual(a2, a3) // false
+   ```
+
+* **Syntax:** nature.util.isEqual(a, b)
+* **Parameters:** 
+  - a: array.
+  - b: array.
+* **Returns:** boolean.
+
+***
+
+### print()
+
+* **Description:** prints the generated tree of an array.
+
+* **Example(s):** 
+   ```javascript
+   let a1 = [4, [1, 1], 0];
+   let a2 = [4, 1, 1];
+   
+   nt.util.print(
+         a1,
+         a2,
+   );
+   /*
+    * Array(3)
+    *  ├─ 4
+    *  │
+    *  ├─┬ Array(2):
+    *  │·├─ 1
+    *  │·└─ 1
+    *  └─ 0
+
+    * Array(3)
+    *  ├─ 4
+    *  ├─ 1
+    *  └─ 1
+    */
+   ```
+
+* **Syntax:** nature.util.print(array, ..., ...)
+* **Parameters:** only arrays.
+* **Returns:** undefined.
+
+***
+

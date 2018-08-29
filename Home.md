@@ -15,11 +15,18 @@ Nature.js contains:
   - [GitHub](https://github.com/CodingTrain/)
   - [Twitter](http://twitter.com/shiffman)
   - [Youtube](http://youtube.com/user/shiffman)
-* 3Blue1Brown: 
+  - [Web](http://www.thecodingtrain.com)
+* 3Blue1Brown:
   - [GitHub](https://github.com/3b1b/)
   - [Twitter](https://twitter.com/3blue1brown)
   - [Youtube](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw)
+  - [Web](http://www.3blue1brown.com)
 * Code Bullet: 
   - [GitHub](https://github.com/Code-Bullet/)
   - [Twitter](https://twitter.com/code_bullet)
   - [Youtube](https://www.youtube.com/CodeBullet)
+* Jabrils (SEFDStuff): 
+  - [GitHub](https://github.com/SEFDStuff)
+  - [Twitter](https://twitter.com/SEFDStuff)
+  - [Youtube](https://www.youtube.com/channel/UCQALLeQPoZdZC4JNUboVEUg)
+  - [Web](https://sefdstuff.com)

@@ -15,9 +15,6 @@
 * [matMul](Util#matmul)
 ***
 
-### [Constants](Constants)
-***
-
 ### Methods
 * [Activation](Activation)
   - [Sigmoid](Activation#sigmoid)
@@ -31,4 +28,7 @@
 
 * [Learning](Learning)
   - [plat](Learning#plat)
+***
 
+### [Constants](Constants)
+***

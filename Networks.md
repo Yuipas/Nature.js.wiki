@@ -23,22 +23,8 @@ let network = new nature.FNN(4, 3);
   - layers: Number of layers of the network.
 ***
 ### Functions
-- toArray: Transforms the output values of the layers to arrays.
-- forward:
-   Activates the network to produce an output.
-   ```javascript
-   xor.forward(0, 0);
-   xor.forward([0, 0]);
-   ```
-
-   ```javascript
-   nature.util.print(
-        xor.forward([0, 0], [0, 1], [1, 0], [1, 1])
-        // xor.forward([0, 0]),
-        // xor.forward([0, 1]),
-        // xor.forward([1, 0]),
-        // xor.forward([1, 1])
-   );
-   ```
-
+- forward()
+- _forward()
+- toArray()
+- construct()
 ***

@@ -12,4 +12,4 @@
 * **Syntax:** nature.util.argMax(list)
 * **Parameters:** 
   - list: number array.
-* **Returns:** undefined
+* **Returns:** integer

@@ -12,5 +12,5 @@
 * [clone](Util#clone)
 * [isEqual](Util#isequal)
 * [print](Util#print)
-* [matMul](Util#matMul)
+* [matMul](Util#matmul)
 ***

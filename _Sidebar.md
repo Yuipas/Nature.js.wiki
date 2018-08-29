@@ -4,7 +4,7 @@
 
 ***
 
-### Util
+### [Util](Util)
 * [argMax](Util#argmax)
 * [max](Util#max)
 * [random](Util#random)

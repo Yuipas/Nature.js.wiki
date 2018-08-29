@@ -194,3 +194,29 @@
 
 ***
 
+### matMul()
+
+* **Description:** calculates the multiplication of two matrices. See [Matrix Multiplication](http://www.matrixmultiplication.xyz)
+
+* **Example(s):** 
+   ```javascript
+   let errors = [[0.2, -0.3]];
+   let weights = [[4.2, 2.1], [-1.9, 0.4]]; 
+   let propagatedErrors = nt.util.matMul(errors, weights);
+
+   nature.util.print(propagatedErrors);
+   /*
+    * Array(1)
+    *  │
+    *  └─┬ Array(2):
+    *  ··├─ 1.41
+    *  ··└─ 0.3
+    */
+   ```
+
+* **Syntax:** nature.util.matMul(e, p)
+* **Parameters:** 
+  - e: array with n columns.
+  - p: array with n rows.
+* **Returns:** array.
+

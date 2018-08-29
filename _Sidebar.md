@@ -1,7 +1,10 @@
 ## Nature.js
 
 ### Class
-
+* [Network](Network)
+* [Layer](Layer)
+* [Neuron](Neuron)
+* [Trainer](Trainer)
 ***
 
 ### [Util](Util)

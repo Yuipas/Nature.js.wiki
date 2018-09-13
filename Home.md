@@ -1,5 +1,3 @@
-## Nature.js
-
 ### What's this?
 Nature.js is a deep-learning library.
 
